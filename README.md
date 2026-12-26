@@ -6,6 +6,9 @@ A complete, documented collection of my **MySQL** solutions for all **50 / 50 pr
 
 This repository demonstrates end-to-end relational querying skills—progressing from foundational `SELECT` filtering and multi-table joins to correlated subqueries, rolling 7-day window calculations, `GROUP_CONCAT`, `DELETE` self-joins, and case-sensitive regular expressions (`REGEXP_LIKE`).
 
+## Highlighted Solutions
+Check out my top SQL patterns (correlated subqueries, window functions, CTEs, and aggregations) in [highlighted_solutions.sql](./highlighted_solutions.sql).
+
 ## Topics Covered
 - **Select & Basic Joins** — Filtering, `LEFT JOIN`, Self Joins, `CROSS JOIN`
 - **Basic Aggregate Functions** — `GROUP BY`, `HAVING`, `COUNT(DISTINCT)`, `AVG`, `SUM`, `ROUND`
